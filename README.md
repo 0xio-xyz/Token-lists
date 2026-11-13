@@ -48,6 +48,7 @@ The node's `octra_tokensByAddress` leaves some collections out of a wallet's hol
 | Geodesics | Mainnet | `octH9hzVMGgvCieiERVZGMfXvTa1FHGneESb28212yPPu6J` |
 | Geodesics | Devnet | `oct2anqvVd5ciBGzqtVZK5pKZehbrQgPnDcw7pnWnCNSWkK` |
 | Colonies | Devnet | `octEYrJrypHj2xndM39PokSMM5gGoxEEncKB8k9qGFyhrym` |
+| Octra Name System | Devnet | `oct91H1swTpzRnN91cW5EdMtcBBL4mPQADsKZcNWihowjLN` |
 
 ### Collection Entry Format
 
@@ -68,6 +69,40 @@ The node's `octra_tokensByAddress` leaves some collections out of a wallet's hol
 | `symbol` | string | Collection symbol (`get_symbol` or `symbol`); may be empty |
 
 To add a collection, add an entry to the `collections` array, increment the minor version, update the timestamp and open a Pull Request. The contract must answer `balance_of(address)`.
+
+## Name Services
+
+`octra.namelist.json` lists the name service contract per network:
+
+```
+https://raw.githubusercontent.com/0xio-xyz/Token-lists/main/octra.namelist.json
+```
+
+| Name | Suffix | Network | Address |
+|------|--------|---------|---------|
+| Octra Name System | `.oct` | Devnet | `oct91H1swTpzRnN91cW5EdMtcBBL4mPQADsKZcNWihowjLN` |
+
+### Service Entry Format
+
+```json
+{
+  "network": "devnet",
+  "address": "oct91H1swTpzRnN91cW5EdMtcBBL4mPQADsKZcNWihowjLN",
+  "name": "Octra Name System",
+  "symbol": "ONS",
+  "suffix": ".oct"
+}
+```
+
+| Field | Type | Description |
+|-------|------|-------------|
+| `network` | string | `mainnet` or `devnet` |
+| `address` | string | Name service contract address (starts with `oct`, 47 chars) |
+| `name` | string | Name of the service, as the contract reports it (`get_contract_info`) |
+| `symbol` | string | Symbol of the service, as the contract reports it |
+| `suffix` | string | The ending of the names it resolves, with the dot |
+
+One entry per network and suffix. Names are tokens, so the same contract is also listed in `octra.nftlist.json`. A changed contract replaces its entry and increments the major version. A wallet that sends to a name should show the full address the name resolves to and resolve it again right before signing.
 
 ## Current Tokens
 
@@ -220,7 +255,7 @@ Follows [semantic versioning](https://semver.org/):
 - **Minor** - New token added
 - **Patch** - Metadata update (logo, description, etc.)
 
-The NFT list (`octra.nftlist.json`) is versioned the same way, per collection.
+The NFT list (`octra.nftlist.json`) is versioned the same way, per collection. The name list (`octra.namelist.json`) too, per service; a changed contract address is a major version.
 
 ## Network Info
 
@@ -238,6 +273,7 @@ The NFT list (`octra.nftlist.json`) is versioned the same way, per collection.
 token-lists/
   octra.tokenlist.json   # Token list
   octra.nftlist.json     # NFT collection list
+  octra.namelist.json    # Name service list
   logos/                  # Token logo files
   HOW_TO_ADD_TOKEN.md    # Guide for listing your token
   DOCUMENTATION.md       # Detailed docs and integration guide

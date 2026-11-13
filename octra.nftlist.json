@@ -2,10 +2,10 @@
   "name": "0xio NFT collections",
   "version": {
     "major": 1,
-    "minor": 0,
+    "minor": 1,
     "patch": 0
   },
-  "timestamp": "2026-10-11T00:00:00.000Z",
+  "timestamp": "2026-11-13T00:00:00.000Z",
   "logoURI": "https://cdn.jsdelivr.net/gh/0xio-xyz/Token-lists@main/logos/Octra/Oct_Public.svg",
   "keywords": [
     "0xio",
@@ -51,6 +51,12 @@
       "address": "octEYrJrypHj2xndM39PokSMM5gGoxEEncKB8k9qGFyhrym",
       "name": "Colonies",
       "symbol": "COLONIES"
+    },
+    {
+      "network": "devnet",
+      "address": "oct91H1swTpzRnN91cW5EdMtcBBL4mPQADsKZcNWihowjLN",
+      "name": "Octra Name System",
+      "symbol": "ONS"
     }
   ]
 }

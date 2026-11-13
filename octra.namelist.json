@@ -1,0 +1,27 @@
+{
+  "name": "0xio name services",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "timestamp": "2026-11-13T00:00:00.000Z",
+  "logoURI": "https://cdn.jsdelivr.net/gh/0xio-xyz/Token-lists@main/logos/Octra/Oct_Public.svg",
+  "keywords": [
+    "0xio",
+    "octra",
+    "mainnet",
+    "devnet",
+    "wallet",
+    "names"
+  ],
+  "services": [
+    {
+      "network": "devnet",
+      "address": "oct91H1swTpzRnN91cW5EdMtcBBL4mPQADsKZcNWihowjLN",
+      "name": "Octra Name System",
+      "symbol": "ONS",
+      "suffix": ".oct"
+    }
+  ]
+}
