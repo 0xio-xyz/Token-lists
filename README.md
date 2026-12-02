@@ -46,6 +46,7 @@ The node's `octra_tokensByAddress` leaves some collections out of a wallet's hol
 | tungstenoct | Mainnet | `oct6gz4LUn5NAePzgis2PdBBQrUMLZv8uuZS9ZCPecxaRXA` |
 | Pegasa | Mainnet | `octHWfjg87B9Li57tgHc3d1ZKWYHY1ijwyFdvDNDTnSsY6o` |
 | Geodesics | Mainnet | `octH9hzVMGgvCieiERVZGMfXvTa1FHGneESb28212yPPu6J` |
+| Nullxie | Mainnet | |
 | Geodesics | Devnet | `oct2anqvVd5ciBGzqtVZK5pKZehbrQgPnDcw7pnWnCNSWkK` |
 | Colonies | Devnet | `octEYrJrypHj2xndM39PokSMM5gGoxEEncKB8k9qGFyhrym` |
 | Octra Name System | Devnet | `oct91H1swTpzRnN91cW5EdMtcBBL4mPQADsKZcNWihowjLN` |
