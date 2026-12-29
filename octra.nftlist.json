@@ -2,10 +2,10 @@
   "name": "0xio NFT collections",
   "version": {
     "major": 1,
-    "minor": 2,
+    "minor": 3,
     "patch": 0
   },
-  "timestamp": "2026-12-03T00:00:00.000Z",
+  "timestamp": "2026-12-29T00:00:00.000Z",
   "logoURI": "https://cdn.jsdelivr.net/gh/0xio-xyz/Token-lists@main/logos/Octra/Oct_Public.svg",
   "keywords": [
     "0xio",
@@ -57,6 +57,12 @@
       "address": "oct91H1swTpzRnN91cW5EdMtcBBL4mPQADsKZcNWihowjLN",
       "name": "Octra Name System",
       "symbol": "ONS"
+    },
+    {
+      "network": "mainnet",
+      "address": "octPLLZp6ce4PQA1XQWjPMmSzNmNDXHygjc12zVQhiX7NqG",
+      "name": "Octone",
+      "symbol": "OCTONE"
     },
     {
       "network": "mainnet",
